@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">듀얼 번역기</string>
+
+    <string name="capture_channel_name">화면 캡처</string>
+    <string name="capture_notification_title">메인 화면 캡처 중</string>
+    <string name="capture_notification_text">듀얼 번역기가 메인 화면을 캡처하고 있습니다.</string>
+    <string name="capture_notification_stop">중지</string>
+    <string name="capture_error_invalid_intent">캡처 권한 정보를 읽을 수 없습니다.</string>
+    <string name="capture_error_display_unavailable">기본 디스플레이 정보를 읽을 수 없습니다.</string>
+    <string name="capture_error_projection_failed">화면 캡처 세션을 시작할 수 없습니다.</string>
+
+    <string name="btn_capture_start">캡처 시작</string>
+    <string name="btn_capture_stop">캡처 중지</string>
+    <string name="btn_translate_short">번역</string>
+    <string name="btn_mode_overlay">보기: 오버레이</string>
+    <string name="btn_mode_list">보기: 목록</string>
+    <string name="switch_auto_translate">자동 번역(스크롤 정지)</string>
+
+    <string name="cd_floating_btn_format">%1$s, %2$s, 길게 누르면 설정</string>
+    <string name="cd_floating_action_ready">번역</string>
+    <string name="cd_floating_action_busy">번역 중</string>
+    <string name="cd_floating_action_ai_loading">AI 고품질 번역 요청 중</string>
+    <string name="cd_capture_state_active">캡처 수신 중</string>
+    <string name="cd_capture_state_waiting">캡처 대기 중</string>
+    <string name="cd_capture_state_off">캡처 꺼짐</string>
+    <string name="cd_action_open_settings">설정 열기</string>
+
+
+    <string name="status_waiting">대기</string>
+    <string name="status_waiting_with_size">%1$dx%2$d @%3$d · 대기</string>
+    <string name="status_active">%1$dx%2$d @%3$d · 정상 · %4$d초 전</string>
+    <string name="status_error">오류 · %1$s</string>
+
+    <string name="banner_move_to_dual_screen">메인 화면에 떠 있어 자동 번역이 보류됩니다. 앱을 듀얼 스크린으로 옮겨 주세요.</string>
+    <string name="notice_protected_screen">보호된 화면이라 캡처할 수 없습니다</string>
+    <string name="notice_no_chinese_found">중국어를 찾지 못했습니다</string>
+    <string name="notice_translation_failed">번역 모델이 준비되지 않아 원문과 환산 가격을 표시합니다.</string>
+    <string name="notice_ocr_failed">화면 텍스트 인식 중 오류가 발생했습니다. 다시 시도해 주세요.</string>
+    <string name="notice_no_frame_yet">아직 수신된 캡처 프레임이 없습니다. 잠시 후 다시 시도해 주세요.</string>
+    <string name="notice_capture_consent_denied">화면 캡처 동의가 거부되었습니다.</string>
+    <string name="notice_allow_on_main_display">오른쪽 메인 화면에서 캡처를 허용해 주세요</string>
+    <string name="btn_download_model">모델 다운로드</string>
+
+    <string name="ai_error_auth_key">AI 번역 실패: API 키 오류(401·403)입니다.</string>
+    <string name="ai_error_quota_billing">AI 번역 실패: 잔액 부족 또는 한도 초과(402·429)입니다.</string>
+    <string name="ai_error_model_not_found">AI 번역 실패: 모델 이름을 찾을 수 없습니다(404).</string>
+    <string name="ai_error_request_rejected">AI 번역 실패: 서비스가 요청을 거부했습니다. API 키와 모델 이름을 확인해 주세요.</string>
+    <string name="ai_error_network_timeout">AI 번역 실패: 연결 실패 또는 시간 초과입니다.</string>
+    <string name="ai_error_other">AI 번역 실패: 응답 오류로 기본 번역을 유지합니다.</string>
+
+    <string name="empty_initial_guide">우측 하단 [번역] 버튼을 눌러 화면 캡처와 번역을 시작하세요.\n길게 누르면 설정(자동 번역·목록 보기·환율·AI 번역)을 열 수 있습니다.</string>
+    <string name="list_empty_result">표시할 번역 항목이 없습니다.</string>
+
+    <string name="detail_title">번역 상세</string>
+    <string name="detail_label_translated">번역문 (한국어)</string>
+    <string name="detail_label_source">원문 (중국어)</string>
+    <string name="detail_label_prices">환산 가격</string>
+    <string name="detail_price_item">%1$s %2$s</string>
+    <string name="btn_copy_translated">번역문 복사</string>
+    <string name="btn_copy_source">원문 복사</string>
+    <string name="btn_close">닫기</string>
+    <string name="btn_cancel">취소</string>
+
+    <string name="copy_dialog_title">클립보드 복사</string>
+    <string name="copy_option_korean">한국어(번역문) 복사</string>
+    <string name="copy_option_chinese">중국어(원문) 복사</string>
+    <string name="clip_label_translated">번역문</string>
+    <string name="clip_label_source">원문</string>
+    <string name="toast_copied_translated">번역문을 복사했습니다.</string>
+    <string name="toast_copied_source">원문을 복사했습니다.</string>
+
+    <string name="settings_title">설정</string>
+    <string name="settings_capture_section">화면 캡처 및 보기</string>
+    <string name="settings_text_size_label">번역 글자 크기</string>
+    <string name="settings_text_size_small">작게</string>
+    <string name="settings_text_size_normal">보통</string>
+    <string name="settings_text_size_large">크게</string>
+    <string name="settings_rate_label">위안화 환율 (원 / 1 CNY)</string>
+    <string name="settings_rate_error">0보다 크고 10,000 이하인 숫자를 입력해 주세요.</string>
+    <string name="settings_model_section">폰 안 번역 모델 (Google ML Kit)</string>
+    <string name="settings_model_unknown">상태 확인 중…</string>
+    <string name="settings_model_missing">미설치 (다운로드 필요)</string>
+    <string name="settings_model_downloading">다운로드 중…</string>
+    <string name="settings_model_elapsed">경과 시간: %1$d초</string>
+    <string name="settings_model_ready">준비 완료 (오프라인 사용 가능)</string>
+    <string name="settings_model_failed">실패: %1$s</string>
+    <string name="settings_btn_redownload">재다운로드</string>
+    <string name="settings_redownload_offline">네트워크 연결이 없어 모델 다운로드를 시작할 수 없습니다.</string>
+    <string name="settings_redownload_started">모델 다운로드를 시작했습니다.</string>
+    <string name="settings_btn_save">저장</string>
+    <string name="toast_rate_saved">환율을 저장했습니다.</string>
+
+    <string name="settings_ai_section">AI 번역 (선택)</string>
+    <string name="settings_translation_status_on_device">지금 번역: 폰 안 번역 (Google ML Kit)</string>
+    <string name="settings_translation_status_ai_ready">지금 번역: 폰 안 번역 (Google ML Kit) 먼저 → %1$s로 다듬기</string>
+    <string name="settings_translation_status_model_auto">%1$s · 화면이 바뀔 때마다</string>
+    <string name="settings_translation_status_model_manual">%1$s · \"번역\"을 누를 때만</string>
+    <string name="settings_translation_status_needs_key">AI 번역은 API 키를 넣으면 시작합니다</string>
+    <string name="ai_model_desc_default">기본</string>
+    <string name="ai_model_desc_cheapest">가장 저렴</string>
+    <string name="ai_model_desc_fast">빠름</string>
+    <string name="ai_model_desc_quality_high_cost">품질 우선 · 요금 높음</string>
+    <string name="ai_model_custom">직접 입력</string>
+    <string name="floating_source_on_device">폰</string>
+    <string name="ai_badge_on_device">폰 번역</string>
+    <string name="ai_badge_provider">%1$s 번역</string>
+    <string name="detail_translation_source">번역 출처: %1$s</string>
+    <string name="settings_ai_enable_switch">AI 고품질 번역</string>
+    <string name="settings_ai_provider_label">서비스 선택</string>
+    <string name="ai_provider_gemini">Gemini</string>
+    <string name="ai_provider_claude">Claude</string>
+    <string name="ai_provider_deepseek">DeepSeek</string>
+    <string name="ai_provider_openai">OpenAI</string>
+    <string name="ai_provider_openrouter">OpenRouter</string>
+    <string name="ai_provider_qwen">Qwen (Alibaba, 싱가포르)</string>
+    <string name="ai_provider_mistral">Mistral</string>
+    <string name="ai_provider_groq">Groq</string>
+    <string name="ai_company_gemini">Google (Gemini)</string>
+    <string name="ai_company_claude">Anthropic (Claude)</string>
+    <string name="ai_company_deepseek">DeepSeek</string>
+    <string name="ai_company_openai">OpenAI</string>
+    <string name="ai_company_openrouter">OpenRouter</string>
+    <string name="ai_company_qwen">Alibaba Cloud (Qwen, 싱가포르)</string>
+    <string name="ai_company_mistral">Mistral AI</string>
+    <string name="ai_company_groq">Groq</string>
+    <string name="settings_ai_key_guide_format">키 발급 안내: %1$s</string>
+    <string name="settings_ai_key_guide_qwen">키 발급 안내: %1$s (싱가포르 리전 키만 됨)</string>
+    <string name="settings_ai_key_hint">API 키 입력</string>
+    <string name="settings_ai_btn_save_key">키 저장</string>
+    <string name="settings_ai_key_saved">API 키: 저장됨</string>
+    <string name="settings_ai_btn_delete_key">삭제</string>
+    <string name="settings_ai_model_label">모델 이름</string>
+    <string name="settings_ai_auto_switch">자동 번역에도 사용</string>
+    <string name="settings_ai_btn_test">연결 시험</string>
+    <string name="settings_ai_testing">연결 시험 중…</string>
+    <string name="settings_ai_test_ok">연결 시험 성공</string>
+    <string name="settings_ai_key_missing">API 키를 먼저 입력해 주세요.</string>
+    <string name="settings_ai_key_save_failed">API 키를 암호화해 저장하지 못했습니다.</string>
+    <string name="ai_consent_title">AI 고품질 번역 외부 전송 안내</string>
+    <string name="ai_consent_message">• 화면의 글자만(화면 이미지는 제외) 선택한 서비스 제공사(%1$s) 서버로 전송됩니다.\n• 휴대전화·전화번호·카드번호·신분증·이메일·주문번호 등은 자동으로 가리지만, 이름·주소·대화 내용 등은 가려지지 않을 수 있습니다.\n• 선택한 API 서비스의 사용량에 따라 요금이 발생할 수 있습니다.\n• %2$s</string>
+    <string name="ai_consent_extra_gemini">Gemini 무료 등급은 보낸 내용이 제품 개선에 쓰일 수 있습니다.</string>
+    <string name="ai_consent_extra_openrouter">OpenRouter를 거쳐 선택한 모델의 회사로도 전달됩니다.</string>
+    <string name="ai_consent_extra_terms">보관·학습 사용 여부는 해당 회사의 약관을 확인하세요.</string>
+    <string name="ai_consent_agree_enable">동의하고 켜기</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <!-- 보호된 화면 안내를 시험하기 위한 FLAG_SECURE 화면. 테스트 APK에만 들어간다. -->
+        <activity
+            android:name="com.dualtranslator.app.SecureScreenActivity"
+            android:exported="true" />
+    </application>
+</manifest>
